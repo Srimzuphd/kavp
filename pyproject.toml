@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
-    {name = "KAVP Contributors", email = "mzu250004272@mzu.edu.in"},
+    {name = "Sripada H. Ravindranath", email = "mzu250004272@mzu.edu.in"},
 ]
 maintainers = [
     {name = "KAVP Contributors", email = "mzu250004272@mzu.edu.in"},
@@ -24,6 +24,13 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+keywords = [
+    "federated-learning",
+    "applied-federated-ai",
+    "differential-privacy",
+    "privacy-preserving-ml",
+    "kavp",
 ]
 dependencies = [
     "pydantic>=2.0",
@@ -57,6 +64,7 @@ kavp = "kavp.cli:main"
 Homepage = "https://github.com/Srimzuphd/kavp"
 Repository = "https://github.com/Srimzuphd/kavp"
 Issues = "https://github.com/Srimzuphd/kavp/issues"
+"Research Profile" = "https://sripada-research.surge.sh"
 
 [tool.setuptools.packages.find]
 where = ["src"]

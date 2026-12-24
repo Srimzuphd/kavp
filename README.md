@@ -111,6 +111,14 @@ KAVP builds on peer-reviewed research in policy-aware federated learning, includ
 - KAVP-PGC: Knowledge-Based Policy Graph Construction
 - KAVP-GDPR: GDPR-aware federated orchestration with typed policy graphs and chained-hash evidence
 
+## Author
+
+Developed by **Sripada H. Ravindranath**, Applied Federated AI Researcher and creator of the KAVP (Knowledgeable, Adaptive, Versatile, Privacy-Preserving) Federated AI Framework. Affiliated with Mizoram University, his research spans privacy-preserving distributed machine learning, differential privacy, causal-counterfactual decision architectures, and federated remote sensing systems.
+
+- [Academic Profile](https://sripada-research.surge.sh)
+- [ORCID](https://orcid.org/0009-0005-3250-5323)
+- [KAVP on PyPI](https://pypi.org/project/kavp/)
+
 ## Citation
 
 If you use KAVP in academic work, please cite the associated papers. See `CITATION.cff` for metadata.
