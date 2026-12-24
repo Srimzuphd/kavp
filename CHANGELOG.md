@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.2] - 2026-12-24
+
+### Changed
+
+- Updated author metadata, project URLs, and package docstrings.
+
 ## [0.1.0]
 
 ### Added

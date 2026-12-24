@@ -413,7 +413,7 @@ iframe {{ border: 1px solid #30363d; border-radius: 8px; width: 100%; height: 60
   <iframe src="compliance_scores.html"></iframe>
 </div>
 
-<p style="color: #484f58; font-size: 12px; margin-top: 20px;">KAVP v0.1.1 | <a href="https://pypi.org/project/kavp/" style="color:#58a6ff;">PyPI</a> | <a href="https://github.com/Srimzuphd/kavp" style="color:#58a6ff;">GitHub</a></p>
+<p style="color: #484f58; font-size: 12px; margin-top: 20px;">KAVP v0.1.2 | <a href="https://pypi.org/project/kavp/" style="color:#58a6ff;">PyPI</a> | <a href="https://github.com/Srimzuphd/kavp" style="color:#58a6ff;">GitHub</a></p>
 </body></html>"""
 
     index_path = os.path.join(OUTPUT_DIR, "index.html")

@@ -4,7 +4,7 @@
 
 KAVP is an open-source framework for policy-aware, governance-aware, and context-aware federated AI research and orchestration. It provides typed policy graphs, constraint propagation, defeasible conflict resolution, and audit-ready evidence logging.
 
-> **Status:** Research framework (v0.1.1). APIs may change before 1.0.
+> **Status:** Research framework (v0.1.2). APIs may change before 1.0.
 
 ## What is KAVP?
 
@@ -115,7 +115,7 @@ KAVP builds on peer-reviewed research in policy-aware federated learning, includ
 
 Developed by **Sripada H. Ravindranath**, Applied Federated AI Researcher and creator of the KAVP (Knowledgeable, Adaptive, Versatile, Privacy-Preserving) Federated AI Framework. Affiliated with Mizoram University, his research spans privacy-preserving distributed machine learning, differential privacy, causal-counterfactual decision architectures, and federated remote sensing systems.
 
-- [Academic Profile](https://sripada-research.surge.sh)
+- [Academic Profile](https://srimzuphd.github.io)
 - [ORCID](https://orcid.org/0009-0005-3250-5323)
 - [KAVP on PyPI](https://pypi.org/project/kavp/)
 

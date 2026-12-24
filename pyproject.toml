@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kavp"
-version = "0.1.1"
+version = "0.1.2"
 description = "Policy-aware and governance-aware federated AI research framework"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,7 +13,7 @@ authors = [
     {name = "Sripada H. Ravindranath", email = "mzu250004272@mzu.edu.in"},
 ]
 maintainers = [
-    {name = "KAVP Contributors", email = "mzu250004272@mzu.edu.in"},
+    {name = "Sripada H. Ravindranath", email = "mzu250004272@mzu.edu.in"},
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -64,7 +64,7 @@ kavp = "kavp.cli:main"
 Homepage = "https://github.com/Srimzuphd/kavp"
 Repository = "https://github.com/Srimzuphd/kavp"
 Issues = "https://github.com/Srimzuphd/kavp/issues"
-"Research Profile" = "https://sripada-research.surge.sh"
+"Research Profile" = "https://srimzuphd.github.io"
 
 [tool.setuptools.packages.find]
 where = ["src"]
